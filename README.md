@@ -4,7 +4,7 @@ Twenty-one problems, solved once and left where they fell. No write-ups, no seco
 
 ## What it does
 
-It holds solutions, by problem number, in two languages — sixteen Python files and five SQL ones. A slow drip over time: some easy, some medium, nothing chosen to look clever. Each file is one answer that worked the day it was written. The point was never the best solution to problem 135. It was getting 135 to pass and moving on.
+It holds solutions, by problem number, in two languages: sixteen Python files and five SQL ones. A slow drip over time: some easy, some medium, nothing chosen to look clever. Each file is one answer that worked the day it was written. The point was never the best solution to problem 135. It was getting 135 to pass and moving on.
 
 There's no application here. The directory is flat, the names tell you what's inside, and the only running code is the one script that checks the archive hasn't rotted.
 
@@ -53,6 +53,6 @@ Twenty-one in, twenty-one out. If the count ever drops, something rotted.
 
 ## Colophon
 
-Archived. Not actively maintained. If you came looking for the canonical answer to problem `638`, it isn't here — that one never got solved, which is its own kind of entry.
+Archived. Not actively maintained. If you came looking for the canonical answer to problem `638`, it isn't here. That one never got solved, which is its own kind of entry.
 
 [the basement, room 7](https://github.com/AthenaTheOwl)
